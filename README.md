@@ -1,12 +1,9 @@
 <div align="center">
 
-# Tinder API Documentation: The Unofficial Handbook (2026)
+# Tinder API Handbook
 
-**The most complete, up-to-date guide to Tinder's private API: authentication,
-endpoints, request and response formats, client libraries for Python,
-Node.js, TypeScript and C#, and responsible use.**
+An independent reference covering API formats, client libraries and responsible use.
 
-[![Read the handbook](https://img.shields.io/badge/read-the_handbook-0A7EA4?logo=mdbook&logoColor=white)](https://bahriy-dev.github.io/tinder-api-docs/)
 [![Build](https://github.com/bahriy-dev/tinder-api-docs/actions/workflows/deploy.yml/badge.svg)](https://github.com/bahriy-dev/tinder-api-docs/actions/workflows/deploy.yml)
 [![Links](https://github.com/bahriy-dev/tinder-api-docs/actions/workflows/links.yml/badge.svg)](https://github.com/bahriy-dev/tinder-api-docs/actions/workflows/links.yml)
 [![Text: CC BY 4.0](https://img.shields.io/badge/text-CC_BY_4.0-lightgrey.svg)](LICENSE)
